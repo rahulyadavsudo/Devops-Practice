@@ -1,0 +1,13 @@
+{
+  "name": "three-tier-backend",
+  "version": "1.0.0",
+  "description": "Simple backend for a three-tier DevOps practice app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.0",
+    "pg": "^8.12.0"
+  }
+}
